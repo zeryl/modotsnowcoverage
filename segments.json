@@ -1,0 +1,17 @@
+{
+  "Lincoln County": [
+    { "id": 23, "name": "US 61 (North of Troy)" },
+    { "id": 24, "name": "US 61 (South of Troy)" },
+    { "id": 68,  "name": "MO 47 (West to Hawk Point)" },
+    { "id": 69,  "name": "MO 47 (Hawk Point to Warrenton)" },
+    { "id": 973, "name": "MO P (Flint Hill to County Line)" },
+    { "id": 22, "name": "US 61 (South of Troy)" },
+    { "id": 67, "name": "MO 47 Troy to Winfield" },
+    { "id": 63, "name": "HWY 70 (Warrenton to New Florence)" }
+  ],
+  "Commute / Surrounding": [
+    { "id": 25,   "name": "US 61 (St. Charles Co / Interchange)" },
+    { "id": 328,  "name": "MO 79 (North of Old Monroe)" },
+    { "id": 1444, "name": "MO 79 (I-70 to Old Monroe)" }
+  ]
+}
